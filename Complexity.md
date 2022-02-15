@@ -145,6 +145,6 @@ But even the most expressive language still produces code that needs to be execu
 
 ## Inconsistency
 
-Above I stated that rarely will a drop in informational complexity correspond to an increase in cognitive complexity, the main exception to this rule is when there are inconsistencies in the codebase.
+Above I stated that rarely will a drop in informational complexity correspond to an increase in cognitive complexity. The main exception to this rule is when there are inconsistencies in the codebase.
 
 Sometimes consistency is more important than correctness. If your codebase has one small section that, for no particular reason, uses hardcore functional paradigms while the rest of the codebase is written idiomatically, that increases cognitive complexity. If the codebase's idioms loaded into your brain need to be thrown out the window whenever you come across that hardcore functional file, it will only serve to slow you down and increase the chance of bugs. Even if an oracle told you that that one file in your codebase using ultra-functional paradigms is in its simplest possible form, given the context switching required to understand it, it's not worth the cost.
