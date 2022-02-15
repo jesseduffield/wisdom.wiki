@@ -1,1 +1,1 @@
-Welcome to the wisdom wiki!
+This wiki is for me to capture all the bits of programming wisdom I've picked up in my career so far. It's going to be an ongoing work in progress
