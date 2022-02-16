@@ -16,7 +16,7 @@ Complexity in your code has two main costs:
 * cognitive overhead
 * bugs
 
-Cognitive overhead slows down development time and creates a vicious cycle where you work around complexity by adding more complexity rather than stripping things down to what's necessary. This complexity to bugs which cost you even more time because instead of refining your code you're scouring it for bugs.
+Cognitive overhead slows down development time and creates a vicious cycle where you work around complexity by adding more complexity rather than stripping things down to what's necessary. This complexity gives rise to bugs which cost you even more time because instead of refining your code you're scouring it for bugs.
 
 So how does code become unnecessarily complex?
 
