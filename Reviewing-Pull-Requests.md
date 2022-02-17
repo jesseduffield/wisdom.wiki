@@ -1,4 +1,4 @@
-It's much easier to be a lazy reviewer than it is to be a lazy developer: all you need to do is click the approve button. But it's much harder to be a good reviewer than to be a good developer. A good review does not just require a strong foundation of developer experience, it requires communication skills, tactful argumentation, and grace. You'll never need to fear your computer holding a grudge against you for how you go about writing code, but the same is not true when publicly criticising a fellow developer's output.
+It's much easier to be a lazy reviewer than it is to be a lazy developer: all you need to do is click the approve button. But it's much harder to be a good reviewer than to be a good developer. Not only do you need a strong programming experience, you need to be able to communicate that experience in a way that is clear and graceful. You'll never need to fear your computer holding a grudge against you for how you go about writing code, but the same is not true when publicly criticising a fellow developer's output.
 
 ## Understand the problem before looking at the solution
 
