@@ -2,7 +2,7 @@ It's much easier to be a lazy reviewer than it is to be a lazy developer: all yo
 
 ## Understand the problem before looking at the solution
 
-It's all too easy to write perfectly functioning, perfectly structured code which doesn't actually solve the problem that the PR is supposed to solve. Read the PR description and if necessary read the linked ticket to understand the context around the changes.
+It's all too easy to write perfectly functioning, perfectly structured code which doesn't actually solve the problem needs solving. Read the PR description and if necessary read the linked ticket to understand the context around the changes, before diving into the code.
 
 ## Pull down the code
 
