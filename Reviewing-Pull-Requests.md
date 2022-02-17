@@ -22,7 +22,7 @@ Or
 
 > If you write a test whenever you fix a bug, it will verify that the bug is fixed and ensure it doesn't come back.
 
-The first example uses _normative_ language (think _should_, _must_, _ought_). It's the language of morality and ethics. The first example uses _positive_ language, meaning it simply describes reality without suggesting some standard that people should live up to.
+The first example uses _normative_ language (think _should_, _must_, _ought_). It's the language of morality and ethics. The second example uses _positive_ language, meaning it simply describes reality without suggesting some standard that people should live up to.
 
 Normative language is incendiary because:
 * it asserts that you're in a position to tell the person what to do (may be true; still inflammatory)
