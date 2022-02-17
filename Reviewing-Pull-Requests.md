@@ -14,7 +14,7 @@ It's frustrating to address a reviewer's feedback only for them to give new feed
 
 ## Avoid normative language
 
-I'm willing to revise this point over time but so far I've never found normative language useful in a review. Which of the following is better?
+I'm willing to revise this point over time but so far I've never found normative language productive in a review. Which of the following is better?
 
 > Whenever you fix a bug, you must write a test to capture the fix
 
