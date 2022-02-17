@@ -31,7 +31,7 @@ Normative language is incendiary because:
 
 One of the reasons people use normative language is because it spares them the effort of explaining the reasoning behind the norm they want to enforce. If Programming God himself came down from the heavens and said 'Indeed, you must always write a test to capture a bug fix' then you wouldn't be on such shaky ground by invoking the norm. But chances are there is some fairly easy-to-explain reason why a developer should do things in a certain way, and if you elide that reasoning in your review, the submitter learns nothing. Worse still, if you can't write down the reasoning in plain english, you may be enforcing a norm that you don't fully understand yourself, and which may not actually be very helpful.
 
-Normative language is nonetheless powerful, and if you find that you need to wield that power to get a message across, it's better to do it privately than publicly, so that the developer need not lose face.
+Normative language is nonetheless powerful (I've employed it throughout this guide), and if you find that you need to wield that power to get a message across, it's better to do it privately than publicly, so that the developer need not lose face.
 
 ## Capture repeated advice in code standards
 
@@ -43,7 +43,7 @@ There is a big difference between 'This code does not work' and 'Your code does 
 
 I try to stick to inclusive language like 'let's add a spec for this' or 'could we add a spec here?' to emphasise the fact that the resulting PR is the result of a collaboration between the original submitter and the reviewers.
 
-With that said, although you should not attack the submitter, you should attack bad code (notice I'm using normative language here because there's no risk of you feeling publicly shamed from it, and because I'm about to explain the positive reasons right after this insanely long parenthetical). If bad code goes uncriticised you now have two problems: the code itself makes it into your codebase and the person who wrote it will write similarly bad code again. Never hold back from speaking your thoughts about the code for the sake of protecting somebody's self esteem. Negative feedback is a part of everybody's life. It's up to them how they deal with it.
+With that said, although you should not attack the submitter, you should attack bad code. If bad code goes uncriticised you now have two problems: the code itself makes it into your codebase and the person who wrote it will write similarly bad code again. Never hold back from speaking your thoughts about the code for the sake of protecting somebody's self esteem. Negative feedback is a part of everybody's life. It's up to them how they deal with it.
 
 ## Hold the submitter to your standard
 
