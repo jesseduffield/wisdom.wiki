@@ -20,7 +20,7 @@ Cognitive overhead slows down development time and creates a vicious cycle where
 
 So how does code become unnecessarily complex?
 
-# How code becomes complex
+# How code becomes unnecessarily complex
 
 ## Failure to remove duplication
 
@@ -148,3 +148,32 @@ But even the most expressive language still produces code that needs to be execu
 Above I stated that rarely will a drop in informational complexity correspond to an increase in cognitive complexity. The main exception to this rule is when there are inconsistencies in the codebase.
 
 Sometimes consistency is more important than correctness. If your codebase has one small section that, for no particular reason, uses hardcore functional paradigms while the rest of the codebase is written idiomatically, that increases cognitive complexity. If the codebase's idioms loaded into your brain need to be thrown out the window whenever you come across that hardcore functional file, it will only serve to slow you down and increase the chance of bugs. Even if an oracle told you that that one file in your codebase using ultra-functional paradigms is in its simplest possible form, given the context switching required to understand it, it's not worth the cost.
+
+## Premature Optimisation
+
+Consider the following program:
+
+```ruby
+books = get_books()
+books.each { |book|
+  author = authors.find { |author| author.name == book.author_name }
+  puts "book #{book.id} has author #{author.id}"
+}
+```
+
+This has a time complexity of `O(b*a)` where `b` is the number of books and `a` is the number of authors. The reason we're multiplying `b` and `a` is because in the worst case scenario, for every book we'll need to scan the entire list of authors to find a match so we're looking at `a` authors `b` times.
+
+Compare that to the following:
+
+```ruby
+books = get_books()
+authors_by_name = authors.index_by { |author| author.name }
+books.each { |book|
+  author = authors_by_name[book.author_name]
+  puts "book #{book.id} has author #{author.id}"
+}
+```
+
+This only has a time complexity of `O(b+a)` because we make a single pass through the authors to obtain our `authors_by_name` variable, and then we make a single pass through our books, with a constant-time (i.e. `O(1)`) hash lookup on our `authors_by_name` variable for each book.
+
+So we've optimised our code to reduce the time complexity, but we've paid for it in code complexity. Whether such an optimisation is premature depends on the context. If you expect your books and authors database to grow to contain millions of records, then the optimisation is worth it. On the other hand if you know your database will never go beyond a hundred books because it's a pet project, there's no need for the extra complexity.
