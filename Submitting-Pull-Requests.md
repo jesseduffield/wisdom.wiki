@@ -2,7 +2,9 @@ Most dev teams have a code review process where another dev has to approve your 
 
 ## Read your own code first
 
-Before even assigning reviewers you should read your own PR's changes as if you were a reviewer. This will help you catch silly mistakes like commented out code, and `console.log` calls. It will also give you a broader overview of your own changes, which might inspire some additional refactoring. As a reviewer, it's frustrating when you have to leave a comment telling your colleague to lose the stray `console.log` call. It's like cleaning somebody else's room for them!
+Before even assigning reviewers you should read your own PR's changes as if you were a reviewer. This will help you catch silly mistakes like commented out code, and `console.log` calls. As a reviewer, it's frustrating when you have to leave a comment telling your colleague to lose the stray `console.log` call. It's like cleaning somebody else's room for them!
+
+Reading the diff will also give you a broader overview of your own changes, which might inspire some additional refactoring. 
 
 ## Put effort into the description
 
