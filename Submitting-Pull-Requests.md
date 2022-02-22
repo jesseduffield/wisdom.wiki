@@ -18,7 +18,7 @@ Once the reviewer has read through your description, they shouldn't be too surpr
 
 ### Explain why you are making a change
 
-Comments that elucidate the intention behind the code belong in the code base. Comments that explain the _motivation_ behind a _change_ in the code from one commit to the next (or one PR to the next) belong on the PR. Something like 'we're not batching this process because it's currently slow but because we anticipate it to get slower as our db grows' isn't really relevant within the codebase, but will be relevant to the person reviewing your code.
+Comments that elucidate the intention behind the code belong in the code base. Comments that explain the _motivation_ behind a _change_ in the code from one commit to the next (or one PR to the next) belong on the PR. Comments like 'we're batching this now because the old way was super slow' aren't relevant within the codebase, but will be relevant to the person reviewing your code.
 
 ### Make copy/cut pastes explicit
 
