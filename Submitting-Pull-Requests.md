@@ -64,6 +64,10 @@ If there haven't been any recent commits to master but the issues board is choc-
 
 Skim through the code to get a feel for the health of the codebase. Well organised codebases not only have a better chance of adapting to new requirements, they also reflect conscientiousness and experience on the part of the maintainers.
 
+### It's licence
+
+If you're working on a closed-source codebase for a company you typically want to avoid copy-left licences like GPL. Check the licence and ensure its permissive (e.g. BSD, MIT, Apache).
+
 ### Any security concerns
 
 This is the hardest one: check if anything stands out in the code as a security risk.
