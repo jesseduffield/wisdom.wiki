@@ -46,6 +46,37 @@ I like to keep my commits clean so I do a lot of `git commit amend`'s. Once I've
 
 Before merging, you should clean up your commits before merging to master. You don't need to squash everything into one commit, but typically you shouldn't have more than two or three commits to merge in the end. You should never have code that gets added in one commit and then removed in another commit under the one PR, because it makes it harder for others to read through the git log when something goes wrong down the line.
 
+## Justify newly added dependencies
+
+If you add a new dependency to a repo you should explain why you chose that specific dependency and why it's better to use that dependency than implementing the functionality yourself.
+
+Here are some points worth capturing:
+
+### How popular it is
+
+E.g. number of GitHub stars or number of noteworthy orgs using the dependency.
+
+### How well-maintained it is
+
+If there haven't been any recent commits to master but the issues board is choc-a-bloc that's a red flag.
+
+### The quality of the code itself
+
+Skim through the code to get a feel for the health of the codebase. Well organised codebases not only have a better chance of adapting to new requirements, they also reflect conscientiousness and experience on the part of the maintainers.
+
+### Any security concerns
+
+This is the hardest one: check if anything stands out in the code as a security risk.
+
+Another risk is if the maintainer is lazy and lets a contributor slip malicious code into the code base, or if the maintainer themselves goes postal one day and adds the malicious code themselves. These outcomes are basically impossible to predict so don't linger too long on them.
+
+### The dependency's dependencies
+
+Does the depdenency have other dependencies that fail on any of the above tests? If you really want to do your due diligence here it can take quite some time to recursively audit each dependency, but you get to choose your own risk tolerance depending on context.
+
+
+
+
 ## Vendor Lock-in
 
 You may hesitate to commit (pun not intended) so heavily to Github, or any other git hosting service, given that if you switch services, the history of your PRs and all the contextual comments will be lost. You may instead want to keep all your comments within the git ecosystem system via commit messages and [git notes](https://git-scm.com/docs/git-notes). I don't have a strong opinion either way. If we get to a point where I can easily add comments to individual diff lines in a commit, with comment threads, and it's easy for me and everybody on my team to go back and understand why a particular change was made, then I'll advocate for that. But at the moment I don't believe that's a straightforward process outside of a particular vendor.
