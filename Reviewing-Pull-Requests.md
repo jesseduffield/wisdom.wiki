@@ -12,9 +12,9 @@ Sometimes a diff fails to capture what's really going on. It can help to pull do
 
 As a submitter, it's frustrating to address a reviewer's feedback only for them to give new feedback about something they could have mentioned in their initial review. To be honest, I find this to be the hardest part of reviewing code. As the structure of the code improves from one commit to the next, you might get a better grasp on the changes and gain new insights into how things could be structured even better. If you ever give additional feedback that could have been given earlier, you should do so with an apology baked in.
 
-## Avoid normative language
+## Use normative language with care
 
-I'm willing to revise this point over time but so far I've never found normative language productive in a review. Which of the following is better?
+Which of the following is better?
 
 > Whenever you fix a bug, you must write a test to capture the fix
 
@@ -24,14 +24,14 @@ Or
 
 The first example uses _normative_ language (think _should_, _must_, _ought_). It's the language of morality and ethics. The second example uses _positive_ language, meaning it simply describes reality without suggesting some standard that people should live up to.
 
-Normative language is incendiary because:
+Normative language can be incendiary because:
 * it asserts that you're in a position to tell the person what to do (may be true; still inflammatory)
 * it pulls into question their own standards
 * if the person disagrees, you're now fighting a war on moral grounds
 
 One of the reasons people use normative language is because it spares them the effort of explaining the reasoning behind the norm they want to enforce. If Programming God himself came down from the heavens and said 'Indeed, you must always write a test to capture a bug fix' then you wouldn't be on such shaky ground by invoking the norm. But chances are there is some fairly easy-to-explain reason why a developer should do things in a certain way, and if you elide that reasoning in your review, the submitter learns nothing. Worse still, if you can't write down the reasoning in plain english, you may be enforcing a norm that you don't fully understand yourself, and which may not actually be very helpful.
 
-Normative language is nonetheless powerful (I've employed it throughout this guide), and if you find that you need to wield that power to get a message across, it's better to do it privately than publicly, so that the developer need not lose face.
+Normative language is nonetheless powerful (I've employed it throughout this guide), and if you find that you need to wield that power to get a message across, be sure to explain the _why_ behind your suggestion.
 
 ## Capture repeated advice in code standards
 
